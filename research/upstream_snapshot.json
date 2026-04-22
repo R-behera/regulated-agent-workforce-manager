@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "description": "A programming framework for agentic AI",
+    "nameWithOwner": "microsoft/autogen",
+    "stargazerCount": 57337,
+    "updatedAt": "2026-04-22T17:35:38Z",
+    "url": "https://github.com/microsoft/autogen"
+  },
+  "issues": [
+    {
+      "number": 7621,
+      "title": "\ud83d\udc65 Join the OpenClaw autogen Community (WeChat)! \ud83d\udcac\u6b22\u8fce\u52a0\u5165OpenClaw\u793e\u533a\u5fae\u4fe1\u4ea4\u6d41\u7fa4",
+      "url": "https://github.com/microsoft/autogen/issues/7621"
+    },
+    {
+      "number": 7613,
+      "title": "[Feature] Governance extension for AutoGen \u2014 policy enforcement and agent identity",
+      "url": "https://github.com/microsoft/autogen/issues/7613"
+    },
+    {
+      "number": 7612,
+      "title": "Proposal: Agent-to-Agent Commerce Integration via Merxex",
+      "url": "https://github.com/microsoft/autogen/issues/7612"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 7620,
+      "title": "Add AgentCard v1.0 integration",
+      "url": "https://github.com/microsoft/autogen/pull/7620"
+    },
+    {
+      "number": 7619,
+      "title": "Add Sylex Search MCP example (remote SSE, no auth)",
+      "url": "https://github.com/microsoft/autogen/pull/7619"
+    },
+    {
+      "number": 7617,
+      "title": "fix(agentchat): raise clear errors for invalid group chat participants",
+      "url": "https://github.com/microsoft/autogen/pull/7617"
+    }
+  ]
+}
